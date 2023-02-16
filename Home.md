@@ -1,4 +1,11 @@
-Welcome to the modestore wiki
+User stories:
 
+Som en som gillar att handla på nätet vill jag ha produkterna kategoriserade så att jag lättare hittar det jag söker.
 
-hejsan
+Som en som gillar att handla på nätet vill jag ha smidig navigering så att jag sparar tid.
+
+Som en som gillar att handla på nätet vill jag ha en sökfunktion så att jag kan hitta det jag söker.
+
+Som en som gillar att handla på nätet vill jag ha flera betalningsalternativ t.ex.siwsh så att betalningen kan gå smidigt.
+
+Som en som gillar att handla på nätet vill jag att webbplatsen ska vara snygg så att trevligt att handla där.
