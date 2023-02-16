@@ -9,3 +9,5 @@ Som en som gillar att handla på nätet vill jag ha en sökfunktion så att jag 
 Som en som gillar att handla på nätet vill jag ha flera betalningsalternativ t.ex.siwsh så att betalningen kan gå smidigt.
 
 Som en som gillar att handla på nätet vill jag att webbplatsen ska vara snygg så att trevligt att handla där.
+
+Som en som gillar att handla på nätet vill jag kunna göra ett eget konto så att jag kan spara favoriter och ha andra funktioner.
