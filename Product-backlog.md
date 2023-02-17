@@ -11,3 +11,5 @@ Som en som gillar att handla på nätet vill jag ha flera betalningsalternativ t
 Som en som gillar att handla på nätet vill jag att webbplatsen ska vara snygg så att trevligt att handla där.
 
 Som en som gillar att handla på nätet vill jag kunna göra ett eget konto så att jag kan spara favoriter och ha andra funktioner.
+
+Som en som gillar att handla på nätet vill jag kunna se recensioner så att jag kan få ett förtroende för försäljaren.
